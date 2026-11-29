@@ -819,3 +819,4 @@ by the pipeline after each successful upload.
 | 2026-11-28 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/_5j1OGjCuAY) | — |
 | 2026-11-28 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/1xikd3Aftj8) | — |
 | 2026-11-29 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/Gqyy-UXmkBY) | — |
+| 2026-11-29 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/_2bSw7L-Vkg) | — |
