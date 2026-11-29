@@ -821,3 +821,4 @@ by the pipeline after each successful upload.
 | 2026-11-29 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/Gqyy-UXmkBY) | — |
 | 2026-11-29 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/_2bSw7L-Vkg) | — |
 | 2026-11-29 | 2 | 黒 | くろ | kuro | N5 | black | [short](https://youtube.com/shorts/UdkF_REASLg) | — |
+| 2026-11-29 | 3 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/qaGU4wJquFw) | — |
