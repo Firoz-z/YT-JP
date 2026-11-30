@@ -824,3 +824,4 @@ by the pipeline after each successful upload.
 | 2026-11-29 | 3 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/qaGU4wJquFw) | — |
 | 2026-11-30 | 0 | 借りる | かりる | kariru | N5 | to borrow | [short](https://youtube.com/shorts/GLpwRgwIVA8) | — |
 | 2026-11-30 | 0 | 朝ごはん | あさごはん | asagohan | N5 | breakfast | [short](https://youtube.com/shorts/w6PS0RCUwC4) | — |
+| 2026-11-30 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/PSVHbpNKIc8) | — |
