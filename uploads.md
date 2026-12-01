@@ -826,3 +826,4 @@ by the pipeline after each successful upload.
 | 2026-11-30 | 0 | 朝ごはん | あさごはん | asagohan | N5 | breakfast | [short](https://youtube.com/shorts/w6PS0RCUwC4) | — |
 | 2026-11-30 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/PSVHbpNKIc8) | — |
 | 2026-12-01 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/F6R52_HQydU) | — |
+| 2026-12-01 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/ibhNj64RGc4) | — |
