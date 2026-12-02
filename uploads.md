@@ -831,3 +831,4 @@ by the pipeline after each successful upload.
 | 2026-12-02 | 0 | 髪 | かみ | kami | N4 | hair (on the head) | [short](https://youtube.com/shorts/qFXCgcbfdqw) | — |
 | 2026-12-02 | 1 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/rwUSrNWyrqA) | — |
 | 2026-12-02 | 1 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/bcVgQq_wxYI) | — |
+| 2026-12-02 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/aKTmJlD-nBA) | — |
