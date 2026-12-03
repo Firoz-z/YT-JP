@@ -835,3 +835,4 @@ by the pipeline after each successful upload.
 | 2026-12-03 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/Tz6hOBZhS6Q) | — |
 | 2026-12-03 | 1 | 御目出度う | おめでとう | omedetou | N3 | congratulations!; well done!; best wishes! | [short](https://youtube.com/shorts/xePKyS8yID8) | — |
 | 2026-12-03 | 2 | 暖かい | あたたかい | atatakai | N3 | warm; mild; (pleasantly) hot | [short](https://youtube.com/shorts/YKMLLOedGBY) | — |
+| 2026-12-03 | 3 | 暖かい | あたたかい | atatakai | N3 | warm; mild; (pleasantly) hot | [short](https://youtube.com/shorts/NOI0yV0B5-g) | — |
