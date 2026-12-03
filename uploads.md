@@ -832,3 +832,4 @@ by the pipeline after each successful upload.
 | 2026-12-02 | 1 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/rwUSrNWyrqA) | — |
 | 2026-12-02 | 1 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/bcVgQq_wxYI) | — |
 | 2026-12-02 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/aKTmJlD-nBA) | — |
+| 2026-12-03 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/Tz6hOBZhS6Q) | — |
