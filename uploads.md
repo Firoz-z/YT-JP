@@ -837,3 +837,4 @@ by the pipeline after each successful upload.
 | 2026-12-03 | 2 | 暖かい | あたたかい | atatakai | N3 | warm; mild; (pleasantly) hot | [short](https://youtube.com/shorts/YKMLLOedGBY) | — |
 | 2026-12-03 | 3 | 暖かい | あたたかい | atatakai | N3 | warm; mild; (pleasantly) hot | [short](https://youtube.com/shorts/NOI0yV0B5-g) | — |
 | 2026-12-04 | 1 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/dAVpHtrWTBE) | — |
+| 2026-12-04 | 2 | ご馳走様 | ごちそうさま | gochisousama | N2 | thank you (for the meal); that was a delicious meal | [short](https://youtube.com/shorts/NC5Uw5f9R3s) | — |
