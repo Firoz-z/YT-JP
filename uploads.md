@@ -842,3 +842,4 @@ by the pipeline after each successful upload.
 | 2026-12-05 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/unx9T2vgYcE) | — |
 | 2026-12-05 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/R7HUSULF4cE) | — |
 | 2026-12-05 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/2rjcgxOnNAw) | — |
+| 2026-12-05 | 3 | 鉛筆 | えんぴつ | enpitsu | N5 | (wooden) pencil | [short](https://youtube.com/shorts/H3DucHepfE8) | — |
