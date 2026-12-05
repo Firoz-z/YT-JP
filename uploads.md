@@ -840,3 +840,4 @@ by the pipeline after each successful upload.
 | 2026-12-04 | 2 | ご馳走様 | ごちそうさま | gochisousama | N2 | thank you (for the meal); that was a delicious meal | [short](https://youtube.com/shorts/NC5Uw5f9R3s) | — |
 | 2026-12-04 | 3 | ご馳走様 | ごちそうさま | gochisousama | N2 | thank you (for the meal); that was a delicious meal | [short](https://youtube.com/shorts/T_4uxOJna7I) | — |
 | 2026-12-05 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/unx9T2vgYcE) | — |
+| 2026-12-05 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/R7HUSULF4cE) | — |
