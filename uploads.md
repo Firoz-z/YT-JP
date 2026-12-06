@@ -845,3 +845,4 @@ by the pipeline after each successful upload.
 | 2026-12-05 | 3 | 鉛筆 | えんぴつ | enpitsu | N5 | (wooden) pencil | [short](https://youtube.com/shorts/H3DucHepfE8) | — |
 | 2026-12-06 | 0 | 洗濯機 | せんたくき | sentakuki | — | washing machine; (clothes) washer | [short](https://youtube.com/shorts/pBQue5yS7jE) | — |
 | 2026-12-06 | 0 | 始める | はじめる | hajimeru | N4 | to start; to begin; to commence | [short](https://youtube.com/shorts/ilOYfupxw0k) | — |
+| 2026-12-06 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/Q819pIRD0to) | — |
