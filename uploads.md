@@ -847,3 +847,4 @@ by the pipeline after each successful upload.
 | 2026-12-06 | 0 | 始める | はじめる | hajimeru | N4 | to start; to begin; to commence | [short](https://youtube.com/shorts/ilOYfupxw0k) | — |
 | 2026-12-06 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/Q819pIRD0to) | — |
 | 2026-12-06 | 3 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/dysXBdzVMSo) | — |
+| 2026-12-07 | 0 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/wseHi3xmGfU) | — |
