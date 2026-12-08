@@ -852,3 +852,4 @@ by the pipeline after each successful upload.
 | 2026-12-07 | 2 | 嚏 | くしゃみ | kushami | N2 | sneeze; sneezing | [short](https://youtube.com/shorts/24EUK3VzUKE) | — |
 | 2026-12-08 | 0 | 眩暈 | めまい | memai | N2 | dizziness; giddiness; vertigo | [short](https://youtube.com/shorts/jdwDkdyoz58) | — |
 | 2026-12-08 | 0 | 眩暈 | めまい | memai | N2 | dizziness; giddiness; vertigo | [short](https://youtube.com/shorts/iYi3aVlFJHw) | — |
+| 2026-12-08 | 0 | 眩暈 | めまい | memai | N2 | dizziness; giddiness; vertigo | [short](https://youtube.com/shorts/uXV7Vnlw1eg) | — |
