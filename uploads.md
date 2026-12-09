@@ -855,3 +855,4 @@ by the pipeline after each successful upload.
 | 2026-12-08 | 0 | 眩暈 | めまい | memai | N2 | dizziness; giddiness; vertigo | [short](https://youtube.com/shorts/uXV7Vnlw1eg) | — |
 | 2026-12-08 | 2 | 眩暈 | めまい | memai | N2 | dizziness; giddiness; vertigo | [short](https://youtube.com/shorts/rexjKY2_4Kk) | — |
 | 2026-12-09 | 0 | 肩 | かた | kata | N3 | shoulder | [short](https://youtube.com/shorts/gy1lkUS3Ex8) | — |
+| 2026-12-09 | 0 | 狐 | きつね | kitsune | — | fox (esp. the red fox, Vulpes vulpes) | [short](https://youtube.com/shorts/5CFJBMCJreM) | — |
