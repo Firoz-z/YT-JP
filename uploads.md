@@ -872,3 +872,4 @@ by the pipeline after each successful upload.
 | 2026-12-13 | 0 | 鼻 | はな | hana | N5 | nose | [short](https://youtube.com/shorts/YycOBRloVNg) | — |
 | 2026-12-13 | 0 | 今日 | きょう | kyou | N3 | today; this day | [short](https://youtube.com/shorts/Y9Y0SimhPks) | — |
 | 2026-12-13 | 0 | 林檎 | りんご | ringo | — | apple (fruit) | [short](https://youtube.com/shorts/aEN4za9dHvc) | — |
+| 2026-12-13 | 0 | 林檎 | りんご | ringo | — | apple (fruit) | [short](https://youtube.com/shorts/RhZTZYGB8Hc) | — |
