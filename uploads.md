@@ -876,3 +876,4 @@ by the pipeline after each successful upload.
 | 2026-12-14 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/-pIT9LIkjzE) | — |
 | 2026-12-14 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/TZmmpps2CPw) | — |
 | 2026-12-14 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/4CSkl0wx01A) | — |
+| 2026-12-14 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/TG3HOUjDxKg) | — |
