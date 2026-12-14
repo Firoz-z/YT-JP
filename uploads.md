@@ -874,3 +874,4 @@ by the pipeline after each successful upload.
 | 2026-12-13 | 0 | 林檎 | りんご | ringo | — | apple (fruit) | [short](https://youtube.com/shorts/aEN4za9dHvc) | — |
 | 2026-12-13 | 0 | 林檎 | りんご | ringo | — | apple (fruit) | [short](https://youtube.com/shorts/RhZTZYGB8Hc) | — |
 | 2026-12-14 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/-pIT9LIkjzE) | — |
+| 2026-12-14 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/TZmmpps2CPw) | — |
