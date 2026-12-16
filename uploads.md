@@ -886,3 +886,4 @@ by the pipeline after each successful upload.
 | 2026-12-16 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/rlyDkCz6rY4) | — |
 | 2026-12-16 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/im69oNIk1VE) | — |
 | 2026-12-16 | 2 | 習う | ならう | narau | N5 | to take lessons in; to be taught; to learn (from a teacher) | [short](https://youtube.com/shorts/Ehnp446Nm-Q) | — |
+| 2026-12-16 | 3 | 考える | かんがえる | kangaeru | N4 | to think (about, of); to think over; to ponder | [short](https://youtube.com/shorts/iZDddRR56qs) | — |
