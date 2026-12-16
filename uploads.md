@@ -885,3 +885,4 @@ by the pipeline after each successful upload.
 | 2026-12-16 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/p8Ug-2PvsCM) | — |
 | 2026-12-16 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/rlyDkCz6rY4) | — |
 | 2026-12-16 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/im69oNIk1VE) | — |
+| 2026-12-16 | 2 | 習う | ならう | narau | N5 | to take lessons in; to be taught; to learn (from a teacher) | [short](https://youtube.com/shorts/Ehnp446Nm-Q) | — |
