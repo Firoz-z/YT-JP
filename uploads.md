@@ -889,3 +889,4 @@ by the pipeline after each successful upload.
 | 2026-12-16 | 3 | 考える | かんがえる | kangaeru | N4 | to think (about, of); to think over; to ponder | [short](https://youtube.com/shorts/iZDddRR56qs) | — |
 | 2026-12-17 | 3 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/8diVSR1KRUI) | — |
 | 2026-12-18 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/6qBWsYMZoxQ) | — |
+| 2026-12-18 | 1 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/iuqQx9qeLF0) | — |
