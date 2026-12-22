@@ -903,3 +903,4 @@ by the pipeline after each successful upload.
 | 2026-12-22 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/gCwR1o0i6Q4) | — |
 | 2026-12-22 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/vAuUkCddwVg) | — |
 | 2026-12-22 | 1 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/EJfziq2ujKU) | — |
+| 2026-12-22 | 2 | 如何して | どうして | doushite | N1 | how; in what way; by what means | [short](https://youtube.com/shorts/-N9VLzZMvOU) | — |
