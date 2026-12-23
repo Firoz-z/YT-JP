@@ -907,3 +907,4 @@ by the pipeline after each successful upload.
 | 2026-12-22 | 3 | 如何して | どうして | doushite | N1 | how; in what way; by what means | [short](https://youtube.com/shorts/Wtb0s_oKcZM) | — |
 | 2026-12-23 | 0 | 雲 | くも | kumo | N4 | cloud | [short](https://youtube.com/shorts/y0s7OJZWPPA) | — |
 | 2026-12-23 | 1 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/BNXw-S0gIaY) | — |
+| 2026-12-23 | 2 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/Ix0gK-hMZxg) | — |
