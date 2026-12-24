@@ -908,3 +908,4 @@ by the pipeline after each successful upload.
 | 2026-12-23 | 0 | 雲 | くも | kumo | N4 | cloud | [short](https://youtube.com/shorts/y0s7OJZWPPA) | — |
 | 2026-12-23 | 1 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/BNXw-S0gIaY) | — |
 | 2026-12-23 | 2 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/Ix0gK-hMZxg) | — |
+| 2026-12-24 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/sTkx02s5eLc) | — |
