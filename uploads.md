@@ -915,3 +915,4 @@ by the pipeline after each successful upload.
 | 2026-12-24 | 3 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/LGydH7Mc5X0) | — |
 | 2026-12-25 | 0 | 笑顔 | えがお | egao | N3 | smiling face; smile | [short](https://youtube.com/shorts/WE-N3xjnCf4) | — |
 | 2026-12-25 | 1 | 差 | さ | sa | N3 | difference; variation | [short](https://youtube.com/shorts/JmuUWYarvwY) | — |
+| 2026-12-25 | 2 | 類似 | るいじ | ruiji | N1 | resemblance; similarity; likeness | [short](https://youtube.com/shorts/hPRFZTuNP0Y) | — |
