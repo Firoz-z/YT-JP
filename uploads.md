@@ -916,3 +916,4 @@ by the pipeline after each successful upload.
 | 2026-12-25 | 0 | 笑顔 | えがお | egao | N3 | smiling face; smile | [short](https://youtube.com/shorts/WE-N3xjnCf4) | — |
 | 2026-12-25 | 1 | 差 | さ | sa | N3 | difference; variation | [short](https://youtube.com/shorts/JmuUWYarvwY) | — |
 | 2026-12-25 | 2 | 類似 | るいじ | ruiji | N1 | resemblance; similarity; likeness | [short](https://youtube.com/shorts/hPRFZTuNP0Y) | — |
+| 2026-12-25 | 3 | 不正 | ふせい | fusei | N3 | injustice; unfairness; wrongdoing | [short](https://youtube.com/shorts/1q06ZV0rCdQ) | — |
