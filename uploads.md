@@ -913,3 +913,4 @@ by the pipeline after each successful upload.
 | 2026-12-24 | 1 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/2QhVvCWtHwA) | — |
 | 2026-12-24 | 2 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/SfGIQ8LYZqQ) | — |
 | 2026-12-24 | 3 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/LGydH7Mc5X0) | — |
+| 2026-12-25 | 0 | 笑顔 | えがお | egao | N3 | smiling face; smile | [short](https://youtube.com/shorts/WE-N3xjnCf4) | — |
