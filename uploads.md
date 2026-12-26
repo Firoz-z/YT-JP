@@ -917,3 +917,4 @@ by the pipeline after each successful upload.
 | 2026-12-25 | 1 | 差 | さ | sa | N3 | difference; variation | [short](https://youtube.com/shorts/JmuUWYarvwY) | — |
 | 2026-12-25 | 2 | 類似 | るいじ | ruiji | N1 | resemblance; similarity; likeness | [short](https://youtube.com/shorts/hPRFZTuNP0Y) | — |
 | 2026-12-25 | 3 | 不正 | ふせい | fusei | N3 | injustice; unfairness; wrongdoing | [short](https://youtube.com/shorts/1q06ZV0rCdQ) | — |
+| 2026-12-26 | 0 | 狐 | きつね | kitsune | — | fox (esp. the red fox, Vulpes vulpes) | [short](https://youtube.com/shorts/hjEU-2P_Uv8) | — |
