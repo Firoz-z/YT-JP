@@ -922,3 +922,4 @@ by the pipeline after each successful upload.
 | 2026-12-26 | 2 | 狐 | きつね | kitsune | — | fox (esp. the red fox, Vulpes vulpes) | [short](https://youtube.com/shorts/-dKE0c5CBDY) | — |
 | 2026-12-26 | 3 | 程度 | ていど | teido | N3 | degree; amount; grade | [short](https://youtube.com/shorts/2ApARI6Seio) | — |
 | 2026-12-27 | 0 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/-PWY9TJ0O9U) | — |
+| 2026-12-27 | 1 | 狐 | きつね | kitsune | — | fox (esp. the red fox, Vulpes vulpes) | [short](https://youtube.com/shorts/PQNeVey4hq0) | — |
