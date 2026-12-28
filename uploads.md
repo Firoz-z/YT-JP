@@ -927,3 +927,4 @@ by the pipeline after each successful upload.
 | 2026-12-27 | 3 | 計画 | けいかく | keikaku | N3 | plan; project; schedule | [short](https://youtube.com/shorts/-j61fDhPfHg) | — |
 | 2026-12-28 | 0 | 記事 | きじ | kiji | N3 | article; news story; report | [short](https://youtube.com/shorts/IsNGysQOXRU) | — |
 | 2026-12-28 | 2 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/XBAh1skHo_c) | — |
+| 2026-12-28 | 3 | 感心 | かんしん | kanshin | N3 | admiration; being impressed | [short](https://youtube.com/shorts/w-2Q8VqHbBs) | — |
