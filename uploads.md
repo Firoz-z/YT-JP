@@ -925,3 +925,4 @@ by the pipeline after each successful upload.
 | 2026-12-27 | 1 | 狐 | きつね | kitsune | — | fox (esp. the red fox, Vulpes vulpes) | [short](https://youtube.com/shorts/PQNeVey4hq0) | — |
 | 2026-12-27 | 2 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/916dMabyYHU) | — |
 | 2026-12-27 | 3 | 計画 | けいかく | keikaku | N3 | plan; project; schedule | [short](https://youtube.com/shorts/-j61fDhPfHg) | — |
+| 2026-12-28 | 0 | 記事 | きじ | kiji | N3 | article; news story; report | [short](https://youtube.com/shorts/IsNGysQOXRU) | — |
