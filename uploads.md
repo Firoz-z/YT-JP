@@ -930,3 +930,4 @@ by the pipeline after each successful upload.
 | 2026-12-28 | 3 | 感心 | かんしん | kanshin | N3 | admiration; being impressed | [short](https://youtube.com/shorts/w-2Q8VqHbBs) | — |
 | 2026-12-29 | 0 | 役割 | やくわり | yakuwari | N3 | part; assigning (allotment of) parts; role | [short](https://youtube.com/shorts/sAF6Jr7LCrQ) | — |
 | 2026-12-29 | 0 | 特徴 | とくちょう | tokuchou | N3 | feature; trait; characteristic | [short](https://youtube.com/shorts/9mFMWFdPznU) | — |
+| 2026-12-29 | 1 | 結果 | けっか | kekka | N3 | result; consequence; outcome | [short](https://youtube.com/shorts/QeR-8RVngsU) | — |
