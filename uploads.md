@@ -932,3 +932,4 @@ by the pipeline after each successful upload.
 | 2026-12-29 | 0 | 特徴 | とくちょう | tokuchou | N3 | feature; trait; characteristic | [short](https://youtube.com/shorts/9mFMWFdPznU) | — |
 | 2026-12-29 | 1 | 結果 | けっか | kekka | N3 | result; consequence; outcome | [short](https://youtube.com/shorts/QeR-8RVngsU) | — |
 | 2026-12-29 | 2 | 原因 | げんいん | gen'in | N4 | cause; origin; source | [short](https://youtube.com/shorts/47-ber1c1Co) | — |
+| 2026-12-30 | 0 | 魅力 | みりょく | miryoku | N3 | charm; fascination; glamour | [short](https://youtube.com/shorts/tP3pyiPfZOA) | — |
