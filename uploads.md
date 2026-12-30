@@ -934,3 +934,4 @@ by the pipeline after each successful upload.
 | 2026-12-29 | 2 | 原因 | げんいん | gen'in | N4 | cause; origin; source | [short](https://youtube.com/shorts/47-ber1c1Co) | — |
 | 2026-12-30 | 0 | 魅力 | みりょく | miryoku | N3 | charm; fascination; glamour | [short](https://youtube.com/shorts/tP3pyiPfZOA) | — |
 | 2026-12-30 | 0 | 段階 | だんかい | dankai | N2 | stage; step; phase | [short](https://youtube.com/shorts/vNJQ9tyZ-_0) | — |
+| 2026-12-30 | 1 | 選択 | せんたく | sentaku | N3 | choice; selection; option | [short](https://youtube.com/shorts/4qth3YBUISM) | — |
