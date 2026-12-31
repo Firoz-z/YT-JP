@@ -939,3 +939,4 @@ by the pipeline after each successful upload.
 | 2026-12-31 | 0 | 感情 | かんじょう | kanjou | N3 | emotion; feeling; feelings | [short](https://youtube.com/shorts/BrHqD14ApZY) | — |
 | 2026-12-31 | 0 | 正確 | せいかく | seikaku | N3 | accurate; correct; precise | [short](https://youtube.com/shorts/gDCmrddCq-Y) | — |
 | 2026-12-31 | 2 | 傾向 | けいこう | keikou | N3 | tendency; trend; inclination | [short](https://youtube.com/shorts/oPlkm4ncTd4) | — |
+| 2026-12-31 | 2 | 動向 | どうこう | doukou | N1 | trend; tendency; movement | [short](https://youtube.com/shorts/uJJTjwQ8Au4) | — |
