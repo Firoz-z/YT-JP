@@ -936,3 +936,4 @@ by the pipeline after each successful upload.
 | 2026-12-30 | 0 | 段階 | だんかい | dankai | N2 | stage; step; phase | [short](https://youtube.com/shorts/vNJQ9tyZ-_0) | — |
 | 2026-12-30 | 1 | 選択 | せんたく | sentaku | N3 | choice; selection; option | [short](https://youtube.com/shorts/4qth3YBUISM) | — |
 | 2026-12-30 | 2 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/GtVPM9OQkXc) | — |
+| 2026-12-31 | 0 | 感情 | かんじょう | kanjou | N3 | emotion; feeling; feelings | [short](https://youtube.com/shorts/BrHqD14ApZY) | — |
