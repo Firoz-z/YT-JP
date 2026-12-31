@@ -937,3 +937,4 @@ by the pipeline after each successful upload.
 | 2026-12-30 | 1 | 選択 | せんたく | sentaku | N3 | choice; selection; option | [short](https://youtube.com/shorts/4qth3YBUISM) | — |
 | 2026-12-30 | 2 | 不味い | まずい | mazui | N1 | bad(-tasting); unpalatable; unsavoury | [short](https://youtube.com/shorts/GtVPM9OQkXc) | — |
 | 2026-12-31 | 0 | 感情 | かんじょう | kanjou | N3 | emotion; feeling; feelings | [short](https://youtube.com/shorts/BrHqD14ApZY) | — |
+| 2026-12-31 | 0 | 正確 | せいかく | seikaku | N3 | accurate; correct; precise | [short](https://youtube.com/shorts/gDCmrddCq-Y) | — |
