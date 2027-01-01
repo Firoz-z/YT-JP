@@ -943,3 +943,4 @@ by the pipeline after each successful upload.
 | 2027-01-01 | 0 | 分類 | ぶんるい | bunrui | N2 | classification; categorization; sorting | [short](https://youtube.com/shorts/FxnPrqSO55w) | — |
 | 2027-01-01 | 0 | 体力 | たいりょく | tairyoku | N1 | physical strength; power; stamina | [short](https://youtube.com/shorts/x-9W71fCFP4) | — |
 | 2027-01-01 | 1 | 才能 | さいのう | sainou | N3 | talent; ability | [short](https://youtube.com/shorts/5QO6bncaX1o) | — |
+| 2027-01-01 | 2 | 頭 | あたま | atama | N5 | head | [short](https://youtube.com/shorts/mFlw9oyy-QQ) | — |
