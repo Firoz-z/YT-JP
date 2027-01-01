@@ -941,3 +941,4 @@ by the pipeline after each successful upload.
 | 2026-12-31 | 2 | 傾向 | けいこう | keikou | N3 | tendency; trend; inclination | [short](https://youtube.com/shorts/oPlkm4ncTd4) | — |
 | 2026-12-31 | 2 | 動向 | どうこう | doukou | N1 | trend; tendency; movement | [short](https://youtube.com/shorts/uJJTjwQ8Au4) | — |
 | 2027-01-01 | 0 | 分類 | ぶんるい | bunrui | N2 | classification; categorization; sorting | [short](https://youtube.com/shorts/FxnPrqSO55w) | — |
+| 2027-01-01 | 0 | 体力 | たいりょく | tairyoku | N1 | physical strength; power; stamina | [short](https://youtube.com/shorts/x-9W71fCFP4) | — |
