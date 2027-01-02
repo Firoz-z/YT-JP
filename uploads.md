@@ -945,3 +945,4 @@ by the pipeline after each successful upload.
 | 2027-01-01 | 1 | 才能 | さいのう | sainou | N3 | talent; ability | [short](https://youtube.com/shorts/5QO6bncaX1o) | — |
 | 2027-01-01 | 2 | 頭 | あたま | atama | N5 | head | [short](https://youtube.com/shorts/mFlw9oyy-QQ) | — |
 | 2027-01-02 | 0 | ご馳走様 | ごちそうさま | gochisousama | N2 | thank you (for the meal); that was a delicious meal | [short](https://youtube.com/shorts/mTGlpEtt9KM) | — |
+| 2027-01-02 | 0 | ご馳走様 | ごちそうさま | gochisousama | N2 | thank you (for the meal); that was a delicious meal | [short](https://youtube.com/shorts/Yb1pBJJZ6B0) | — |
